@@ -1,0 +1,5 @@
+purple
+white
+orange
+# Descarga una imagen y la llama foto.jpg
+curl -o foto.jpg https://picsum.photos/300/200
